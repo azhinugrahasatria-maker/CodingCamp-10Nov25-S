@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List Yana Apps</title>
+
+<!--link to external CSS file-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    
+    <!--Header section-->
+    <header>
+        <h1 class="text-2xl font-bold pb-5">Todo List Yana Apps</h1>
+    </header>
+    
+
+    <!--main content goes here-->
+    <main>
+        <!--form section-->
+         <section class="form-section">
+            <form>
+                <!--todo input-->
+                <input type="text" class="border rounded p-2" id="todo-input" placeholder="Enter a new todo item">
+                
+                <!--todo input-->
+                <input type="date" class="border rounded p-2" id="todo-date" placeholder="Enter due date">
+            </form>
+
+            <!--Add button-->
+            <button type="button" onclick="addTodo()" class="border rounded p-2 bg-green-500 text-white">Add todo</button>
+         </section>
+
+         <!--action section-->
+         <section class="flex pt-2 justify-between">
+            
+            <!--Clear All Button-->
+            <button class="border rounded p-2 bg-red-500 text-white">Clear All todos</button>
+            
+            <!--=Filter Options-->
+            <button class="border rounded p-2 bg-green-500 text-white">filter todos</button>
+            <font></font>
+         
+        </section>
+
+            <!--todo list section-->
+         <section class="pt-2">
+            <header>
+                <h1 class="text-2xl font-semibold">list of todos</h1>
+            </header>
+            
+            <ul class="pt-2" id="todo-list">
+                <!--todo items will be dynamically added here-->
+                <li>no todos available</li>
+            </ul>
+            </section>
+         
+    </main>
+    
+    <!--Footer section-->
+    <footer class="pt-5">
+        <p>&copy; 2025 Todo List Yana Apps</p>
+    </footer>
+
+    <!--Link to external JavaScript file-->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
